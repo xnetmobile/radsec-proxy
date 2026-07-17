@@ -1,0 +1,7 @@
+# Never commit deployment certificates or private keys
+certs/*
+!certs/.gitkeep
+
+# Local environment overrides
+docker-compose.override.yml
+.env
